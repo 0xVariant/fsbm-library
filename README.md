@@ -23,7 +23,7 @@ Vous pouvez :
 --------------------------------------------
 ### Comment contribuer ?
 
-1. Consultez les [Issues](https://github.com/nv8v/fsbm-library/issues).
+1. Consultez les [Issues](https://github.com/0xVariant/fsbm-library/issues).
 2. Créez un *fork* du dépôt.
 3. Effectuez vos modifications sur une nouvelle branche.
 4. Soumettez une **Pull Request** vers le dépôt principal.
@@ -37,10 +37,10 @@ Vous pouvez :
 
 ## Liens utiles
 
-- [Site web](https://nv8v.github.io/fsbm-library/)
-- [Dépôt GitHub](https://github.com/nv8v/fsbm-library)
-- [Issues](https://github.com/nv8v/fsbm-library/issues)
-- [Pull Requests](https://github.com/nv8v/fsbm-library/pulls)
+- [Site web](https://fsbmc.vercel.app/)
+- [Dépôt GitHub](https://github.com/0xVariant/fsbm-library)
+- [Issues](https://github.com/0xVariant/fsbm-library/issues)
+- [Pull Requests](https://github.com/0xVariant/fsbm-library/pulls)
 
 ---
 
