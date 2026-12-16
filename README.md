@@ -4,9 +4,7 @@
 
 ## 📚 - Organisation
 
-Les ressources suivent cette structure :
-
-**Filière → Semestre → Module → Ressources**
+Depuis l'accueil, chaque filière ouvre directement son dossier Google Drive. Les ressources peuvent rester organisées dans Drive par semestre et module.
 
 Chaque module donne accès à un dossier Google Drive pouvant contenir :
 - Cours et résumés

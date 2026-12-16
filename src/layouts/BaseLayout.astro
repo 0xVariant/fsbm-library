@@ -21,7 +21,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#faf9fc" />
+    <meta name="theme-color" content="#14121a" />
 
     <title>{title}</title>
 
@@ -42,36 +42,12 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
   };
 </script>
 
-    <script is:inline>
-      (() => {
-        const saved = localStorage.getItem('fsbm-theme');
-        const systemDark = matchMedia('(prefers-color-scheme: dark)').matches;
-        document.documentElement.dataset.theme =
-          saved || (systemDark ? 'dark' : 'light');
-      })();
-    </script>
+    <script is:inline>document.documentElement.dataset.theme = "dark";</script>
   </head>
 
   <body>
     <slot />
 
-    <script>
-      const syncBrandLogos = () => document.querySelectorAll<HTMLImageElement>('[data-brand-logo]').forEach((img) => {
-        img.src = `${window.FSBM.base}${document.documentElement.dataset.theme === 'dark' ? 'fsbm-logo-light-full.png' : 'fsbm-logo-dark-full.png'}`;
-      });
-      syncBrandLogos();
-      document.querySelectorAll('[data-theme-toggle]').forEach((button) =>
-        button.addEventListener('click', () => {
-          const next =
-            document.documentElement.dataset.theme === 'dark'
-              ? 'light'
-              : 'dark';
 
-          document.documentElement.dataset.theme = next;
-          localStorage.setItem('fsbm-theme', next);
-          document.querySelectorAll<HTMLImageElement>('[data-brand-logo]').forEach((img) => { img.src = `${window.FSBM.base}${next === 'dark' ? 'fsbm-logo-light-full.png' : 'fsbm-logo-dark-full.png'}`; });
-        })
-      );
-    </script>
   </body>
 </html>

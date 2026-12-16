@@ -16,7 +16,7 @@ Chaque fichier décrit une filière et contient ses semestres. Chaque semestre c
 
 ## Champs
 
-- Filière : `id` (facultatif), `name`, `slug`, `description` (facultatif), `imageUrl` (facultatif), `semesters`.
+- Filière : `id` (facultatif), `name`, `slug`, `driveUrl` (lien direct vers le dossier Google Drive de toute la filière), `description` (facultatif), `imageUrl` (facultatif), `semesters`.
 - Semestre : `id` (facultatif), `number`, `label` (facultatif), `description` (facultatif), `imageUrl` (facultatif), `modules`.
 - Module : `id` (facultatif), `name`, `code` (facultatif), `description` (facultatif), `imageUrl` (facultatif), `driveUrl`.
 
@@ -27,3 +27,5 @@ Chaque fichier décrit une filière et contient ses semestres. Chaque semestre c
 Le build vérifie les informations obligatoires de la filière et des semestres. Pour chaque module, il exige un nom et une URL HTTPS sur `drive.google.com` contenant un chemin `/folders/<id>`. Un lien manquant ou invalide fait échouer le build au lieu de publier un module sans destination.
 
 Le modèle complet est disponible dans [`catalogue-template.json`](catalogue-template.json).
+
+La page d'accueil affiche uniquement les filières. Chaque carte ouvre directement le dossier Drive de la filière dans un nouvel onglet. Le lien des documents administratifs est configuré dans `src/data/site-config.json` (`administrativeDriveUrl`).
