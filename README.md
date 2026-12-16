@@ -1,7 +1,3 @@
-# FSBM Library
-
-**FSBM Library** est une bibliothèque numérique dédiée aux étudiants de la Faculté des Sciences Ben M'Sik. Elle facilite l'accès aux ressources pédagogiques grâce à une organisation simple par filière, semestre et module.
-
 ## 📚 - Organisation
 
 Depuis l'accueil, chaque filière ouvre directement son dossier Google Drive. Les ressources peuvent rester organisées dans Drive par semestre et module.
