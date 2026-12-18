@@ -36,12 +36,21 @@ const filieres = catalogueFiles
 const administrativeDriveUrl = isDriveFolder(siteConfig.administrativeDriveUrl)
   ? siteConfig.administrativeDriveUrl
   : null;
+
+const contactUrl = 'https://mail.google.com/mail/?view=cm&fs=1&to=fsbmlibrary%40gmail.com&su=Contact%20FSBM%20Library';
 ---
 <BaseLayout title="FSBM Library — Ressources universitaires">
   <div class="site-shell home-shell">
     <header class="topbar">
       <a class="brand brand-image" href={import.meta.env.BASE_URL} aria-label="FSBM Library — accueil">
         <img src={`${import.meta.env.BASE_URL}fsbm-logo-light-full.png`} alt="FSBM Library" />
+      </a>
+      <a class="contact-link" href={contactUrl} target="_blank" rel="noopener noreferrer" aria-label="Contacter FSBM Library par Gmail">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3.5 6.5A2.5 2.5 0 0 1 6 4h12a2.5 2.5 0 0 1 2.5 2.5v11A2.5 2.5 0 0 1 18 20H6a2.5 2.5 0 0 1-2.5-2.5v-11Z" stroke="currentColor" stroke-width="1.6"/>
+          <path d="m4.5 6 7.5 6 7.5-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Contact</span>
       </a>
     </header>
 
