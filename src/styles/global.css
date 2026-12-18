@@ -83,3 +83,11 @@ a.administrative-button:hover{transform:translateY(-2px);border-color:var(--acce
 .filiere-icon svg{width:23px;height:23px}
 .filiere-copy{flex:1}
 @media(max-width:620px){.filiere-icon{width:40px;height:40px;flex-basis:40px}.filiere-card{gap:14px}}
+
+
+/* Bookmark identity */
+.home-shell .brand-image{width:auto;max-width:none;gap:11px;text-decoration:none}
+.home-shell .brand-image .brand-symbol{width:27px;height:43px;object-fit:contain;flex:none}
+.home-shell .brand-wordmark{color:var(--ink);font:700 17px/1 Manrope,sans-serif;letter-spacing:-.55px;white-space:nowrap}
+.home-shell .brand-wordmark strong{font-weight:800;color:#b8b0f0}
+@media(max-width:620px){.home-shell .brand-image{width:auto}.home-shell .brand-symbol{width:23px;height:37px}.home-shell .brand-wordmark{font-size:15px}}
