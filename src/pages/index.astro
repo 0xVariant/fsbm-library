@@ -6,6 +6,7 @@ type FiliereEntry = {
   id?: string;
   name: string;
   slug: string;
+  description?: string | null;
   driveUrl?: string | null;
   semesters: unknown[];
 };
@@ -60,12 +61,22 @@ const contactUrl = 'https://mail.google.com/mail/?view=cm&fs=1&to=fsbmlibrary%40
           {filieres.map((filiere) => (
             isDriveFolder(filiere.driveUrl) ? (
               <a class="filiere-card" href={filiere.driveUrl!}>
-                <span>{filiere.name}</span>
+                <span class="filiere-copy">
+                  <strong>{filiere.name}</strong>
+                  {filiere.slug === 'biologie' && filiere.description && (
+                    <small>{filiere.description}</small>
+                  )}
+                </span>
                 <span class="card-arrow" aria-hidden="true">↗</span>
               </a>
             ) : (
               <div class="filiere-card is-unavailable" aria-label={`${filiere.name} — lien Google Drive à configurer`}>
-                <span>{filiere.name}</span>
+                <span class="filiere-copy">
+                  <strong>{filiere.name}</strong>
+                  {filiere.slug === 'biologie' && filiere.description && (
+                    <small>{filiere.description}</small>
+                  )}
+                </span>
                 <span class="card-arrow" aria-hidden="true">↗</span>
               </div>
             )
