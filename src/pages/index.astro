@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import siteConfig from '../data/site-config.json';
 
 type FiliereEntry = {
   id?: string;
@@ -34,10 +33,6 @@ const filieres = catalogueFiles
   .filter((filiere) => filiere.name?.trim() && filiere.slug?.trim())
   .sort((a, b) => a.name.localeCompare(b.name, 'fr'));
 
-const administrativeDriveUrl = isDriveFolder(siteConfig.administrativeDriveUrl)
-  ? siteConfig.administrativeDriveUrl
-  : null;
-
 const contactUrl = 'https://mail.google.com/mail/?view=cm&fs=1&to=fsbmlibrary%40gmail.com&su=Contact%20FSBM%20Library';
 
 const filiereIcons: Record<string, string[]> = {
@@ -62,14 +57,13 @@ const filiereIcons: Record<string, string[]> = {
   default: ['M5 3h9l5 5v13H5zM14 3v5h5M8 13h8M8 17h8'],
 };
 ---
-<BaseLayout title="FSBM Library — Ressources universitaires">
+<BaseLayout title="Faceless Library">
   <div class="site-shell home-shell">
     <header class="topbar">
-      <a class="brand brand-image" href={import.meta.env.BASE_URL} aria-label="FSBM Library — accueil">
-        <img class="brand-symbol" src={`${import.meta.env.BASE_URL}bookmark.svg`} alt="" aria-hidden="true" />
-        <span class="brand-wordmark">FSBM <strong>Library</strong></span>
+      <a class="brand brand-image" href={import.meta.env.BASE_URL} aria-label="Faceless Library — accueil">
+        <img class="brand-symbol" src={`${import.meta.env.BASE_URL}bookmark.svg`} alt="Faceless Library" />
       </a>
-      <a class="contact-link" href={contactUrl} target="_blank" rel="noopener noreferrer" aria-label="Contacter FSBM Library par Gmail">
+      <a class="contact-link" href={contactUrl} target="_blank" rel="noopener noreferrer" aria-label="Contacter Faceless Library par Gmail">
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <path d="M3.5 6.5A2.5 2.5 0 0 1 6 4h12a2.5 2.5 0 0 1 2.5 2.5v11A2.5 2.5 0 0 1 18 20H6a2.5 2.5 0 0 1-2.5-2.5v-11Z" stroke="currentColor" stroke-width="1.6"/>
           <path d="m4.5 6 7.5 6 7.5-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -113,24 +107,6 @@ const filiereIcons: Record<string, string[]> = {
             )
           ))}
         </div>
-      </section>
-
-      <section class="administrative-section" aria-label="Documents administratifs">
-        {administrativeDriveUrl ? (
-          <a class="administrative-button" href={administrativeDriveUrl}>
-            <span class="administrative-copy">
-              <strong>Documents administratifs</strong>
-              <small>Formulaires et documents de la faculté</small>
-            </span>
-          </a>
-        ) : (
-          <div class="administrative-button is-unavailable" aria-label="Documents administratifs — lien Google Drive à configurer">
-            <span class="administrative-copy">
-              <strong>Documents administratifs</strong>
-              <small>Formulaires et documents de la faculté</small>
-            </span>
-          </div>
-        )}
       </section>
     </main>
 
