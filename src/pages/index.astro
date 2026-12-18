@@ -63,7 +63,7 @@ const contactUrl = 'https://mail.google.com/mail/?view=cm&fs=1&to=fsbmlibrary%40
               <a class="filiere-card" href={filiere.driveUrl!}>
                 <span class="filiere-copy">
                   <strong>{filiere.name}</strong>
-                  {filiere.slug === 'biologie' && filiere.description && (
+                  {filiere.description && (
                     <small>{filiere.description}</small>
                   )}
                 </span>
@@ -73,7 +73,7 @@ const contactUrl = 'https://mail.google.com/mail/?view=cm&fs=1&to=fsbmlibrary%40
               <div class="filiere-card is-unavailable" aria-label={`${filiere.name} — lien Google Drive à configurer`}>
                 <span class="filiere-copy">
                   <strong>{filiere.name}</strong>
-                  {filiere.slug === 'biologie' && filiere.description && (
+                  {filiere.description && (
                     <small>{filiere.description}</small>
                   )}
                 </span>
