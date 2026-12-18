@@ -75,3 +75,11 @@ a.administrative-button:hover{transform:translateY(-2px);border-color:var(--acce
 .filiere-copy{display:grid;gap:7px;min-width:0}
 .filiere-copy strong{font:inherit}
 .filiere-copy small{color:var(--muted);font:500 11px/1.5 'DM Sans',sans-serif;letter-spacing:0}
+
+
+/* Subject icons on filière cards */
+.filiere-card{justify-content:flex-start;gap:17px}
+.filiere-icon{width:43px;height:43px;flex:0 0 43px;display:grid;place-items:center;border:1px solid #514367;border-radius:10px;background:var(--accent-soft);color:var(--accent)}
+.filiere-icon svg{width:23px;height:23px}
+.filiere-copy{flex:1}
+@media(max-width:620px){.filiere-icon{width:40px;height:40px;flex-basis:40px}.filiere-card{gap:14px}}
