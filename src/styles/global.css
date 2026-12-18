@@ -69,3 +69,9 @@ a.administrative-button:hover{transform:translateY(-2px);border-color:var(--acce
 .contact-link:hover{border-color:var(--accent);background:var(--surface);color:var(--accent)}
 .contact-link svg{width:16px;height:16px}
 @media(max-width:600px){.contact-link{min-height:34px;padding:0 11px;font-size:10px}}
+
+
+/* Optional homepage filiere description */
+.filiere-copy{display:grid;gap:7px;min-width:0}
+.filiere-copy strong{font:inherit}
+.filiere-copy small{color:var(--muted);font:500 11px/1.5 'DM Sans',sans-serif;letter-spacing:0}
