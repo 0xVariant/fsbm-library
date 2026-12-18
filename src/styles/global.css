@@ -88,6 +88,6 @@ a.administrative-button:hover{transform:translateY(-2px);border-color:var(--acce
 /* Bookmark identity */
 .home-shell .brand-image{width:auto;max-width:none;gap:11px;text-decoration:none}
 .home-shell .brand-image .brand-symbol{width:27px;height:43px;object-fit:contain;flex:none}
-.home-shell .brand-wordmark{color:var(--ink);font:700 17px/1 Manrope,sans-serif;letter-spacing:-.55px;white-space:nowrap}
-.home-shell .brand-wordmark strong{font-weight:800;color:#b8b0f0}
-@media(max-width:620px){.home-shell .brand-image{width:auto}.home-shell .brand-symbol{width:23px;height:37px}.home-shell .brand-wordmark{font-size:15px}}
+.home-shell .brand-wordmark{color:var(--ink);font:700 18px/1 Manrope,sans-serif;letter-spacing:-.65px;white-space:nowrap}
+.home-shell .brand-wordmark strong{font-weight:800;color:#b9a2ff;text-shadow:0 0 18px #b9a2ff35;letter-spacing:-1.1px}
+@media(max-width:620px){.home-shell .brand-image{width:auto}.home-shell .brand-symbol{width:23px;height:37px}.home-shell .brand-wordmark{font-size:16px}}
